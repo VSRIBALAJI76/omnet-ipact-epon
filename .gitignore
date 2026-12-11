@@ -1,0 +1,31 @@
+# OMNeT++ build output and generated message code
+out/
+*.o
+*.d
+*.so
+*.a
+Makefile
+Project5
+Project5_dbg
+src/ipact_m.cc
+src/ipact_m.h
+# simulation outputs (the curated raw results are kept as a zip in results/raw)
+*.vec
+*.vci
+*.vms
+*.elog
+*.sca
+!results/raw/*.zip
+/results/*.sca
+# IDE and OS files
+.metadata/
+.settings/
+.project
+.cproject
+.oppbuildspec
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.pyc
+.venv/

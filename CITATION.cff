@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "IPACT for Ethernet PON in OMNeT++: a reproducible simulation study"
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - given-names: "Sri Balaji"
+    family-names: "V"
+    affiliation: "G. S. Sanyal School of Telecommunications, Indian Institute of Technology Kharagpur"
+repository-code: "https://github.com/<your-github-username>/ipact-omnetpp"
+license: MIT
+keywords:
+  - passive optical network
+  - EPON
+  - IPACT
+  - dynamic bandwidth allocation
+  - OMNeT++
+  - self-similar traffic
+abstract: >-
+  OMNeT++ implementation of Interleaved Polling with Adaptive Cycle Time (IPACT) for Ethernet
+  passive optical networks with five grant-sizing services, a Pareto ON/OFF self-similar traffic
+  generator, 950 seeded simulation runs, and analytical validation (saturation bound, Little's law,
+  effective-load analysis).

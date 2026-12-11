@@ -1,0 +1,21 @@
+name: analysis-checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Re-derive the summary from the raw OMNeT++ result files
+        run: python analysis/summarize_results.py --out /tmp/summary.csv
+      - name: Run the analytical consistency checks
+        run: python analysis/validate.py --summary /tmp/summary.csv
+      - name: Check that the figures can be generated
+        run: python analysis/plot_results.py --summary /tmp/summary.csv --outdir /tmp/figures
