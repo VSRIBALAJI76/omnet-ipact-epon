@@ -8,7 +8,7 @@ authors:
   - given-names: "Sri Balaji"
     family-names: "V"
     affiliation: "G. S. Sanyal School of Telecommunications, Indian Institute of Technology Kharagpur"
-repository-code: "https://github.com/<VSRIBALAJI76>/ipact-omnetpp"
+repository-code: "https://github.com/VSRIBALAJI76/omnet-ipact-epon"
 license: MIT
 keywords:
   - passive optical network
