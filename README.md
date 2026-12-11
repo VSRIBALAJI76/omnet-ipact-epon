@@ -102,7 +102,7 @@ docs/                algorithm.md (model details), reproducing.md, roadmap.md, I
 Regenerate all tables and figures from the stored results (no OMNeT++ required):
 
 ```bash
-git clone https://github.com/<VSRIBALAJI76>/ipact-omnetpp.git
+git clone https://github.com/VSRIBALAJI76/omnet-ipact-epon.git
 cd omnet-ipact-epon
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
