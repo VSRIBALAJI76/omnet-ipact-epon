@@ -103,7 +103,7 @@ Regenerate all tables and figures from the stored results (no OMNeT++ required):
 
 ```bash
 git clone https://github.com/<VSRIBALAJI76>/ipact-omnetpp.git
-cd ipact-omnetpp
+cd omnet-ipact-epon
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python analysis/summarize_results.py
